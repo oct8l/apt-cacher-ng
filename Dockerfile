@@ -1,4 +1,4 @@
-FROM debian:trixie-slim@sha256:8aa5a7bf5a1955bddbe7d74fcdd0b91ab30e74362a8b73af672b0481b35b44a0
+FROM debian:trixie-slim@sha256:faa19aad47c2bab02ff384beff2e98af8a452d6a089015a639b502e123d48979
 
 # Package pins use a trailing * at install time so Debian binNMU suffixes
 # (e.g. 3.7.5-1 on amd64 vs 3.7.5-1+b1 on arm64) still match. Renovate only
